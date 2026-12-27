@@ -51,8 +51,6 @@ jobs:
             ${{ matrix.identifier }}-${{ github.ref }}
             ${{ matrix.identifier }}
         path: ${{ env.SCONS_CACHE }}
-    - name: Install cmake
-      uses: lukka/get-cmake@fix-issue-123
     - name: Install Python
       uses: actions/setup-python@v5
       with:
