@@ -39,7 +39,7 @@ void SpoutViewport::poll_server() {
     // switch to use RenderingDevice's get_driver_resource and send the texture handle directly
     if (_using_gl_renderer) {
         _spout->send_texture(
-            rs->texture_get_native_handle(get_viewport_rid()),
+            rs->texture_get_native_handle(rs->viewport_get_texture(get_viewport_rid())),
             0x0DE1, // GL_TEXTURE_2D
             size.x,
             size.y,
